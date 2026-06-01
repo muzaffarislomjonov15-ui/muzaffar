@@ -1,12 +1,29 @@
 {
-  "name": "salesnilpak-netlify-site",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Mini Sales Doctor static app with Netlify Blobs persistence.",
-  "scripts": {
-    "test": "node --check netlify/functions/sales-data.js"
+  "customers": [],
+  "products": [],
+  "sales": [],
+  "cashEntries": [],
+  "openingBalances": [],
+  "openingSummary": {
+    "date": "",
+    "margin": 0,
+    "factoryTotal": 0,
+    "factoryDebtTotal": 0
   },
-  "dependencies": {
-    "@netlify/blobs": "^8.2.0"
-  }
+  "customerRetroBonuses": {},
+  "customerRetroBonusEntries": [],
+  "marginWithdrawals": [],
+  "pricePresets": [],
+  "accounts": [
+    {
+      "login": "Admin",
+      "password": "4455",
+      "displayName": "Admin",
+      "avatar": "",
+      "isRoot": true
+    }
+  ],
+  "orderSequence": 0,
+  "customerDefaultsSeeded": "",
+  "updatedAt": ""
 }
